@@ -1,0 +1,37 @@
+.navbar-hot {
+    background-color: #092748;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.navbar-brand span {
+    color: #F47700;
+}
+
+.navbar-hot .nav-link {
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar-hot .nav-link:hover {
+    color: #F47700;
+}
+
+.btn-inscricao {
+    background-color: #F47700;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 24px;
+    font-weight: bold;
+}
+
+.btn-inscricao:hover {
+    background-color: #ff902b;
+    color: white;
+}
