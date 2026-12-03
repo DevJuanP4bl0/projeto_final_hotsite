@@ -1,37 +1,552 @@
-.navbar-hot {
-    background-color: #092748;
-    padding: 12px 0;
+:root {
+    --azul: #092748;
+    --azul-escuro: #061a33;
+    --laranja: #F47700;
+    --laranja-claro: #ff9a2e;
+    --cinza-fundo: #F4F6FA;
+    --fonte: "Barlow", sans-serif;
 }
 
-.navbar-brand {
-    font-size: 1.5rem;
+body {
+    font-family: var(--fonte);
+    background-color: var(--cinza-fundo);
+    color: var(--azul);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    line-height: 0.85;
+}
+
+.logo i {
+    font-size: 2.2rem;
+    color: var(--laranja);
+}
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.logo-hot {
     color: white;
+    font-size: 1.3rem;
 }
 
-.navbar-brand span {
-    color: #F47700;
-}
-
-.navbar-hot .nav-link {
-    color: white;
-    font-size: 0.9rem;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.navbar-hot .nav-link:hover {
-    color: #F47700;
+.logo-runners {
+    color: var(--laranja);
+    font-size: 1.6rem;
 }
 
 .btn-inscricao {
-    background-color: #F47700;
+    background: linear-gradient(90deg, var(--laranja), var(--laranja-claro));
     color: white;
-    border-radius: 30px;
+    border: none;
+    border-radius: 50px;
     padding: 10px 24px;
-    font-weight: bold;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(244, 119, 0, 0.35);
+    transition: transform 0.3 ease, filter 0.3s ease;
 }
 
-.btn-inscricao:hover {
-    background-color: #ff902b;
+.btn-inscricao:hover,
+.btn-inscricao:focus {
     color: white;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+.btn-inscricao-lg {
+    padding: 14px 32px;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.btn-saiba {
+    border: 2px solid var(--laranja);
+    color: var(--laranja);
+    background: transparent;
+    border-radius: 50px;
+    font-weight: 800;
+    padding: 8px 26px;
+    transition: 0.3s;
+}
+
+.btn-saiba:hover {
+    background-color: var(--laranja);
+    color: white;
+}
+
+.titulo-secao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 6px;
+}
+
+.titulo-secao h2 {
+    font-weight: 800;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.linha-decorativa {
+    width: 110px;
+    height: 2px;
+    background-color: var(--laranja);
+}
+
+.linha-decorativa.linha-longa {
+    width: min(280px, 18vw);
+}
+
+.subtitulo-secao {
+    font-size: 1.15rem;
+    font-weight: 500;
+}
+
+.navbar-hot {
+    background-color: var(--azul);
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-hot .navbar-nav .nav-link {
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.navbar-hot .navbar-nav .nav-link:hover {
+    color: var(--laranja);
+}
+
+.navbar-hot .navbar-nav .nav-link:active {
+    background-color: var(--laranja);
+    color: white;
+}
+
+.hero-hot {
+    background: 
+             linear-gradient(0deg, rgba(6, 26, 51, 0.95) 0%, rgba(6, 26, 51, 0) 40%),
+             linear-gradient(90deg, rgba(6, 26, 51, 0.92) 0%, rgba(6, 26, 51, 0.55) 45%, 
+             rgba(6, 26, 51, 0.1) 100%),
+             url("../img/banner.png");
+    
+    background-size: cover;
+    background-position: center;
+    padding-top: 50px;
+    color: white;
+}
+
+.hero-content {
+    padding: 20px 0;
+}
+
+.hero-titulo {
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(3.5rem, 9vw, 7.5rem);
+    line-height: 0.85;
+    margin-bottom: 0.6rem;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.hero-titulo .destaque {
+    color: var(--laranja)
+}
+
+.hero-slogan {
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+    margin-bottom: 1.5rem;
+}
+
+.hero-info {
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin-bottom: 1.75rem;
+}
+
+.hero-info i {
+    font-size: 1.25rem;
+    margin-right: 8px;
+}
+
+.contador {
+    background-color: rgba(9, 39, 72, 0.85);
+    backdrop-filter: blur(4px);
+    padding: 20px 24px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.contador h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.contador-numeros {
+    display: flex;
+}
+
+.contador-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contador-item + .contador-item {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contador strong {
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.contador span {
+    color: var(--laranja);
+    font-weight: 700s;
+}
+
+.carousel-section {
+    padding: 30px 60px 20px;
+    position: relative;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.img-carrossel {
+    width: 100%;
+    aspect-ratio: 7 / 5;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    transition: transform 0.3 ease;
+}
+
+.img-carrossel:hover {
+    transform: scale(1.03);
+}
+
+.seta-carrossel {
+    width: 44px;
+    height: 44px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--azul);
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.1rem;
+    opacity: 1;  
+}
+
+.seta-carrossel:hover {
+    background-color: var(--laranja);
+}
+
+.carousel-control-prev.seta-carrossel {
+    left: -55px;
+}
+
+.carousel-control-next.seta-carrossel {
+    right: -55px;
+}
+
+.indicadores-hot {
+    position: static;
+    margin: 16px 0 0;
+}
+
+.indicadores-hot [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    margin: 0 5px;
+    border: 0;
+    border-radius: 50%;
+    background-color: white;
+    opacity: 1;
+}
+
+.indicadores-hot:active {
+    background-color: var(--laranja);
+}
+
+.modalidade-card {
+    border: none;
+    border-radius: 16px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(9, 39, 72, 0.08);
+    padding: 24px 16px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.modalidade-card:hover {
+    transform: translateY(-7px);
+}
+
+.icone-corredor {
+    font-size: 3rem;
+    color: var(--laranja);
+    margin-bottom: 8px;
+}
+
+.modalidade-card h3 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0;
+}
+
+.modalidade-card p {
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.experiencia {
+    position: relative;
+    overflow: hidden;
+    background-image: 
+              linear-gradient(90deg, rgba(9, 39, 72, 0.98) 0%, rgba(9, 39, 72, 0.85) 35%, rgba(9, 39, 72, 0) 65%),
+              url("../img/sao-paulo.png");
+    background-size: cover;
+    background-position: center right;
+    color: white;
+}
+
+.experiencia::before,
+.experiencia::after {
+    content: "";
+    position: absolute;
+    background-color: var(--laranja);
+    transform: rotate(-35deg);
+}
+
+.experiencia::before {
+    top: 10px;
+    left: -70px;
+    width: 200px;
+    height: 22px;
+}
+
+.experiencia::after {
+    top: 52px;
+    left: -60px;
+    width: 120px;
+    height: 8px;
+}
+
+.experiencia-texto {
+    padding: 60px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.experiencia-texto h2 {
+    font-weight: 900;
+    font-style: italic;
+    font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+    line-height: 1.05;
+    margin-bottom: 1rem;
+}
+
+.experiencia-texto h2 span {
+    color: var(--laranja);
+}
+
+.experiencia-texto p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.beneficio-item i {
+    font-size: 2.4rem;
+    color: var(--laranja);
+    margin-bottom: 10px;
+}
+
+.beneficio-item h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.beneficio-item small {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.footer-hot {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--azul);
+    color: white;
+}
+
+.footer-hot::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 240px;
+    height: 90px;
+    background: linear-gradient(90deg, var(--laranja), var(--laranja-claro));
+    clip-path: polygon(100% 0, 100% 100%, 25% 100%);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 6px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0 12px;
+}
+
+.footer-links a + a {
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.footer-links a:hover {
+    color: var(--laranja);
+}
+
+.redes a {
+    color: white;
+    font-size: 1.8rem;
+    margin-left: 14px;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    color: var(--laranja);
+}
+
+.footer-hot hr {
+    border-color: rgba(255, 255, 255, 0.25);
+    opacity: 1;
+    margin: 20px 0 14px;
+}
+
+.copyright {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+@media (min-width: 992px) {
+    .beneficio-item:not(:last-child) {
+        border-right: 1px solid #c9ced6;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .navbar-hot .navbar-nav .nav-link {
+        display: inline-block;
+    }
+
+    .hero-hot {
+        padding-top: 30px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .galeria img:nth-child(n + 3) {
+        display: none;
+    }
+
+    .experiencia {
+        background-image: 
+                    linear-gradient(rgba(9, 39, 72, 0.88), rgba(9, 39, 72, 0.88)),
+                    url("../img/sao-paulo.png");
+    }
+
+    .experiencia-texto {
+        padding: 50px 0 40px;
+    }
+
+    .redes a:first-child {
+        margin-left: 0;
+    }
+
+    .footer-hod::after {
+        width: 140px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 575px) {
+    .linha-decorativa,
+    .linha-decorativa.linha-longa {
+        width: 30px;
+    }
+
+    .titulo-secao {
+        gap: 10px;
+    }
+
+    .contador {
+        padding: 16px 12px;
+    }
+
+    .contador-item strong {
+        font-size: 2rem;
+    }
+
+    .carousel-section {
+        padding: 20px 45px;
+    }
+
+    .seta-carrossel {
+        width: 36px;
+        height: 36px;
+        font-size: 0.9rem;
+    }
+
+    .carousel-control-prev.seta-carrossel {
+        left: -42px;
+    }
+
+    .carousel-control-next.seta-carrossel {
+        right: -42px;
+    }
+
+    .img-carrossel {
+        height: 110px;
+    }
 }
