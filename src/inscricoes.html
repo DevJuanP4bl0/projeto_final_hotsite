@@ -3,9 +3,235 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inscreva-se</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+
+    <title>Inscrições | Hot Runners</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-hot">
+            <div class="container-fluid px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand logo" aria-label="Hot Runners - Inicio">
+                    <i class="fa-solid fa-person-running"></i>
+                    <span class="logo-texto">
+                        <span class="logo-hot">HOT</span>
+                        <span class="logo-runners">RUNNERS</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menu">
+                    
+                        <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-1">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="inscricoes.html" class="nav-link active" aria-current="page">Inscrições</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cidade.html" class="nav-link">A Cidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="maratonas.html" class="nav-link">Maratonas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="termo.html" class="nav-link">Termo de Responsabilidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="faq.html" class="nav-link">FAQ</a>
+                        </li>
+                    </ul>
+
+                    <a href="inscricoes.html" class="btn btn-inscricao mt-3 mt-lg-0">
+                        <i class="fa-solid fa-person-running me-1"></i> Inscreva-se
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-pagina hero-inscricoes">
+            <div class="container">
+                <h1>INSCRIÇÕES</h1>
+                <p>Faça parte desse grande desafio!</p>
+            </div>
+        </section>
+
+        <section class="inscricao-area">
+            <div class="container">
+                <div class="card-inscricao">
+                    <div class="row g-0">
+                        <div class="col-lg-8 form-coluna">
+                            <div class="cabecalho-form">
+                                <div class="icone-hexagono">
+                                    <i class="fa-solid fa-clipboard-check"></i>
+                                </div>
+                                <h2>Dados do Atleta</h2>
+                            </div>
+
+                            <form id="form-inscricao" class="form-inscricao" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="nome" class="form-label">Nome Completo <span class="obrigatorio">*</span></label>
+                                        <input type="text" class="form-control" id="nome" name="nome"
+                                               placeholder="Digite seu nome" minlength="3" required>
+                                        <div class="invalid-feedback">Informe seu nome completo.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="filiacao" class="form-label">Filiação <span class="obrigatorio">*</span></label>
+                                        <input type="text" class="form-control" id="filiacao" name="filiacao"
+                                               placeholder="Digite sua filiação" required>
+                                        <div class="invalid-feedback">Informe sua filiação.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="nascimento" class="form-label">Data de Nascimento <span class="obrigatorio">*</span></label>
+                                        <input type="date" class="form-control" id="nascimento" name="nascimento" required>
+                                        <div class="invalid-feedback">Informe uma data de nascimento válida.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="cep" class="form-label">CEP <span class="obrigatorio">*</span></label>
+                                        <div class="cep-wrapper">
+                                            <input type="text" class="form-control" id="cep" name="cep"
+                                                   placeholder="00000-000" inputmode="numeric"
+                                                   maxlength="9" pattern="\9{5}-\d{3}" required>
+                                            <span class="spinner-border spinner-border-sm cep-carregando d-none" role="status">
+                                                <span class="visually-hidden">Buscando CEP...</span>
+                                            </span>
+                                            <div class="invalid-feedback" id="cep-erro">Informe um CEP válido.</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-9">
+                                        <label for="endereco" class="form-label">Endereço <span class="obrigatorio">*</span></label>
+                                        <input type="text" class="form-control" id="endereco" name="endereco"
+                                               placeholder="Preenchido automaticamente pelo CEP" required>
+                                        <div class="invalid-feedback">Informe seu endereço.</div>
+                                    </div>
+
+                                    <div class="col-md-3">
+                                        <label for="numero" class="form-label">Número <span class="obrigatorio">*</span></label>
+                                        <input type="text" class="form-control" id="numero" name="numero"
+                                               placeholder="N°" required>
+                                        <div class="invalid-feedback">Informe o número.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="peso" class="form-label">Peso (kg) <span class="obrigatorio">*</span></label>
+                                        <input type="number" class="form-control" id="peso" name="peso"
+                                               placeholder="Ex: 70" min="20" max="300" step="0.1" required>
+                                        <div class="invalid-feedback">Informe um peso válido.</div>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="altura" class="form-label">Altura (m) <span class="obrigatorio">*</span></label>
+                                        <input type="number" class="form-control" id="altura" name="altura"
+                                               placeholder="Ex: 1.75" min="0.5" max="2.5" step="0.01" required>
+                                        <div class="invalid-feedback">Informe a altura em metros (ex: 1.75).</div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <div class="aviso-imc">
+                                            <i class="fa-solid fa-circle-info"></i>
+                                            <p>
+                                                <strong>IMC:</strong> calculado automaticamente a partir do peso e da altura.<br>
+                                                Permitido apenas IMC entre 17 e 35.
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <div class="alert alert-danger d-none mb-0" id="alerta-imc" role="alert"></div>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-inscricao btn-enviar">
+                                            <i class="fa-regular fa-paper-plane me-2"></i> Enviar Inscrição
+                                         </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="col-lg-4 imc-coluna">
+                            <div class="imc-titulo">
+                                <i class="fa-solid fa-trophy"></i>
+                                <h2>Seu IMC</h2>
+                            </div>
+
+                            <div class="imc-valor" id="imc-valor" aria-live="polite">--</div>
+
+                            <div class="imc-status" id="imc-status">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Faixa ideal:<br>17 a 35</span>
+                            </div>
+
+                            <p class="imc-mensagem">Mantenha um<br> estilo de vida saudável!</p>
+
+                            <div class="corredores-decorativos" aria-hidden="true">
+                                <i class="fa-solid fa-person-running"></i>
+                                <i class="fa-solid fa-person-running"></i>
+                                <i class="fa-solid fa-person-running"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="modal-sucesso" tabindex="-1" aria-labelledby="modal-sucesso-titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-hot">
+                <div class="modal-body text-center p-4">
+                    <i class="fa-solid fa-circle-check modal-icone"></i>
+                    <h3 id="modal-sucesso-titulo">Inscrição realizada!</h3>
+                    <p class="modal-sucesso-texto" class="mb-4"></p>
+                    <button type="button" class="btn btn-inscricao" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-hot footer-simples">
+        <div class="container-fluid px-3 px-lg-5 py-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                <div class="redes">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <span class="divisor d-none d-md-block"></span>
+
+                <p class="copyright">
+                    © 2026 Hot Runners. Todos os direitos reservados.
+                    | São Paulo - SP
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
