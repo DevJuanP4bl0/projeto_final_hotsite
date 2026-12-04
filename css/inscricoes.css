@@ -1,0 +1,245 @@
+.hero-inscricoes {
+    background-image: linear-gradient(90deg, rgba(6, 26, 51, 0.95) 0%, rgba(6, 26, 51, 0.7) 40%,
+                      rgba(6, 26, 51, 0.1) 75%),
+                      url("../img/inscricoes.png");
+}
+
+.inscricao-area {
+    position: relative;
+    z-index: 2;
+    margin-top: -90px;
+    padding-bottom: 50px;
+}
+
+.card-inscricao {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(9, 39, 72, 0.15);
+    overflow: hidden;
+}
+
+.form-coluna {
+    padding: 32px 40px;
+}
+
+.cabecalho-form {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.icone-hexagono {
+    width: 64px;
+    height: 70px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--laranja-claro), var(--laranja));
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    color: white;
+    font-size: 1.8rem;
+}
+
+.cabecalho-form h2 {
+    font-weight: 800;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin: 0;
+}
+
+.form-inscricao .form-label {
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}
+
+.obrigatorio {
+    color: var(--laranja);
+}
+
+.form-inscricao .form-control {
+    border: 1.5px solid #c9d3e3;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 1.05rem;
+    color: var(--azul);
+}
+
+.form-inscricao .form-control::placeholder {
+    color: #8a96a8;
+}
+
+.form-inscricao .form-control:focus {
+    border-color: var(--laranja);
+    box-shadow: 0 0 0 0.2rem rgba(244, 119, 0, 0.2);
+}
+
+.cep-wrapper {
+    position: relative;
+}
+
+.cep-carregando {
+    position: absolute;
+    top: 15px;
+    right: 14px;
+    color: var(--laranja);
+}
+
+.aviso-imc {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background-color: #dbe8fb;
+    border-radius: 10px;
+    padding: 14px 18px;
+}
+
+.aviso-imc i {
+    font-size: 1.9rem;
+    color: var(--azul);
+}
+
+.aviso-imc p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.25rem;
+    border-radius: 12px;
+}
+
+.imc-coluna {
+    position: relative;
+    overflow: hidden;
+    border-left: 1px solid #dfe5ee;
+    padding: 32px 30px 150px;
+    text-align: center;
+}
+
+.imc-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.imc-titulo i {
+    font-size: 2.6rem;
+    color: #f5b000;
+}
+
+.imc-titulo h2 {
+    font-weight: 800;
+    font-size: 2rem;
+    margin: 0;
+}
+
+.imc-valor {
+    background-color: #eaf0f9;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 22px 0;
+    font-size: 2.6rem;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.imc-valor.ok {
+    background-color: #e3f6e8;
+    color: #1e8e3e;
+}
+
+.imc-valor.fora {
+    background-color: #fde4e4;
+    color: #d32f2f;
+}
+
+.imc-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #dfe5ee;
+    color: #1e8e3e;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: left;
+}
+
+.imc-status i {
+    font-size: 2.3rem;
+}
+
+.imc-status-fora {
+    color: #d32f2f;
+}
+
+.imc-mensagem {
+    margin-top: 18px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.corredores-decorativos {
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    gap: 2px;
+    color: #8fb3ec;
+    font-size: 4.5rem;
+}
+
+.corredores-decorativos i:nth-child(1) { opacity: 0.2; }
+.corredores-decorativos i:nth-child(2) { opacity: 0.4; }
+.corredores-decorativos i:nth-child(3) { opacity: 0.7; }
+
+.imc-coluna::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    bottom: -70px;
+    width: 280px;
+    height: 110px;
+    border-top: 10px solid var(--laranja);
+    border-radius: 50%;
+}
+
+.modal-hot {
+    border: none;
+    border-radius: 20px;
+    color: var(--azul);
+}
+
+.modal-icone {
+    font-size: 4rem;
+    color: #1e8e3e;
+    margin-bottom: 12px;
+}
+
+.modal-hot h3 {
+    font-weight: 800;
+}
+
+@media (max-width: 991px) {
+    .imc-coluna {
+        border-left: none;
+        border-top: 1px solid #dfe5ee;
+    }
+}
+
+@media (max-width: 575px) {
+    .inscricao-area {
+        margin-top: -70px;
+    }
+
+    .form-coluna {
+        padding: 24px 20px;
+    }
+}
