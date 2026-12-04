@@ -3,9 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Próximas Maratonas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+
+    <title>Próximas Maratonas | Hot Runners</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-hot">
+            <div class="container-fluid px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand logo" aria-label="Hot Runners - Inicio">
+                    <i class="fa-solid fa-person-running"></i>
+                    <span class="logo-texto">
+                        <span class="logo-hot">HOT</span>
+                        <span class="logo-runners">RUNNERS</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menu">
+                    
+                        <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-1">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="inscricoes.html" class="nav-link active" aria-current="page">Inscrições</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cidade.html" class="nav-link">A Cidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="maratonas.html" class="nav-link">Maratonas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="termo.html" class="nav-link">Termo de Responsabilidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="faq.html" class="nav-link">FAQ</a>
+                        </li>
+                    </ul>
+
+                    <a href="inscricoes.html" class="btn btn-inscricao mt-3 mt-lg-0">
+                        <i class="fa-solid fa-person-running me-1"></i> Inscreva-se
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-pagina hero-compacto hero-maratonas">
+            <div class="container">
+                <h1>PRÓXIMAS<br> <span class="destaque">MARATONAS</span></h1>
+                <p>Confira o calendário das<br> principais maratonas do Brasil.</p>
+            </div>
+        </section>
+
+        <section class="calendario py-5">
+            <div class="container">
+                <div class="titulo-icone">
+                    <span class="titulo-icone-circulo">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </span>
+                    <h2>Calendário de Eventos</h2>
+                </div>
+
+                <div class="table-responsive tabela-eventos">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">Data</th>
+                                <th scope="col">Evento</th>
+                                <th scope="col">Cidade</th>
+                                <th scope="col">Distância</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><time datetime="2027-03-15">15/03/2027</time></td>
+                                <td>Maratona do Rio</td>
+                                <td>Rio de Janeiro - RJ</td>
+                                <td>42 km</td>
+                            </tr>
+
+                            <tr>
+                                <td><time datetime="2027-05-17">17/05/2027</time></td>
+                                <td>Maratona de Florianópolis</td>
+                                <td>Florianópolis - SC</td>
+                                <td>42 km</td>
+                            </tr>
+
+                            <tr>
+                                <td><time datetime="2027-07-12">12/07/2027</time></td>
+                                <td>Maratona de Salvador</td>
+                                <td>Salvador - BA</td>
+                                <td>42 km</td>
+                            </tr>
+
+                            <tr>
+                                <td><time datetime="2027-08-16">16/08/2027</time></td>
+                                <td>Maratona de Brasília</td>
+                                <td>Brasília - DF</td>
+                                <td>42 km</td>
+                            </tr>
+
+                            <tr>
+                                <td><time datetime="2027-10-10">10/10/2027</time></td>
+                                <td>Maratona de Porto Alegre</td>
+                                <td>Porto Alegre - RS</td>
+                                <td>42 km</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-hot footer-simples">
+        <div class="container-fluid px-3 px-lg-5 py-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                <div class="redes">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <span class="divisor d-none d-md-block"></span>
+
+                <p class="copyright">
+                    © 2026 Hot Runners. Todos os direitos reservados.
+                    | São Paulo - SP
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
