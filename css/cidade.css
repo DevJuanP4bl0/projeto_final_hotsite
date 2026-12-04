@@ -4,42 +4,6 @@
     padding: 80px 0;
 }
 
-.hero-cidade::before,
-.hero-cidade::after {
-    display: none;
-}
-
-.hero-cidade p {
-    line-height: 1.2;
-    margin-top: 10px;
-}
-
-.titulo-icone {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-bottom: 28px;
-}
-
-.titulo-icone-circulo {
-    width: 46px;
-    height: 46px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--laranja-claro), var(--laranja));
-    color: white;
-    font-size: 1.3rem;
-}
-
-.titulo-icone h2 {
-    font-weight: 800;
-    font-size: clamp(1.5rem, 2.6vw, 2rem);
-    margin: 0;
-}
-
 .card-ponto {
     height: 100%;
     background-color: white;

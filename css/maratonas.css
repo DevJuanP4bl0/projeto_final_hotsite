@@ -1,0 +1,48 @@
+.hero-maratonas {
+    background-image: linear-gradient(90deg, rgba(9, 39, 72, 0.98) 0%, rgba(9, 39, 72, 0.85) 35%, rgba(9, 39, 72, 0) 65%),
+                      url("../img/maratonas.png");
+}
+
+.tabela-eventos {
+    background-color: white;
+    border: 1px solid #dfe5ee;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(9, 39, 72, 0.08);
+}
+
+.tabela-eventos table {
+    min-width: 560px;
+}
+
+.tabela-eventos th,
+.tabela-eventos td {
+    padding: 14px 20px;
+    color: var(--azul);
+    white-space: nowrap;
+}
+
+.tabela-eventos thead th {
+    background-color: #dbe8fb;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-bottom: none;
+}
+
+.tabela-eventos tbody td {
+    font-size: 1.05rem;
+    font-weight: 500;
+    border-color: #e6ebf2;
+}
+
+.tabela-eventos th + th,
+.tabela-eventos td + td {
+    border-left: 1px solid #e6ebf2;
+}
+
+.tabela-eventos tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabela-eventos tbody tr:hover tr{
+    background-color: #fff4ea;
+}
