@@ -1,0 +1,76 @@
+.hero-cidade {
+    background-image: linear-gradient(90deg, rgba(9, 39, 72, 0.98) 0%, rgba(9, 39, 72, 0.85) 35%, rgba(9, 39, 72, 0) 65%),
+                      url("../img/sao-paulo.png");
+    padding: 80px 0;
+}
+
+.hero-cidade::before,
+.hero-cidade::after {
+    display: none;
+}
+
+.hero-cidade p {
+    line-height: 1.2;
+    margin-top: 10px;
+}
+
+.titulo-icone {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.titulo-icone-circulo {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--laranja-claro), var(--laranja));
+    color: white;
+    font-size: 1.3rem;
+}
+
+.titulo-icone h2 {
+    font-weight: 800;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    margin: 0;
+}
+
+.card-ponto {
+    height: 100%;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(9, 39, 72, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-ponto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(9, 39, 72, 0.15);
+}
+
+.card-ponto img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card-ponto h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+    padding: 16px 12px;
+}
+
+@media (max-width: 575px) {
+    .hero-cidade {
+        padding: 50px 0;
+    }
+}
