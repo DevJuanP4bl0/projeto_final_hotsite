@@ -136,6 +136,15 @@ body {
     color: white;
 }
 
+.navbar-hot .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(244, 119, 0, 0.35);
+}
+
+/* Quando o menu está aberto, o icone vira um X */
+.navbar-hot .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23F47700' stroke-linecap='round' stroke-width='2.5' d='M8 8l14 14M22 8L8 22'/%3e%3c/svg%3e");
+}
+
 .hero-pagina {
     position: relative;
     overflow: hidden;
@@ -328,8 +337,38 @@ body {
 }
 
 @media (max-width: 991px) {
+    .navbar-hot .navbar-collapse {
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .navbar-hot .navbar-nav {
+        gap: 4px;
+    }
+
     .navbar-hot .navbar-nav .nav-link {
-        display: inline-block;
+        display: block;
+        padding: 12px 16px;
+        font-size: 1rem;
+        border-radius: 10px;
+    }
+
+    .navbar-hot .navbar-nav .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .navbar-hot .navbar-nav .nav-link:active {
+        background-color: var(--laranja);
+        color: white;
+    }
+
+    .navbar-hot .navbar-collapse .btn-inscricao {
+        display: block;
+        width: 100%;
+        margin: 14px 0 6px;
+        padding: 12px;
+        font-size: 1.05rem;
     }
 
     .redes a:first-child {

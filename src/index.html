@@ -38,7 +38,7 @@
                 </button>
 
                 <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-1">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-1">
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
                         </li>
@@ -84,7 +84,7 @@
 
                         <a href="inscricoes.html" class="btn btn-inscricao btn-inscricao-lg">
                             <i class="fa-solid fa-person-running me-2"></i>
-                            INSCREVA-SE AGORA →
+                            INSCREVA-SE AGORA
                             <i class="fa-solid fa-arrow-right ms-2"></i>
                         </a>
                     </div>
@@ -120,7 +120,7 @@
             </div>
 
             <div class="carousel-section">
-                <div id="carousel-hot" class="carousel slide" data-bs-ride="carousel">
+                <div id="carousel-hot" class="carousel slide">
 
                     <div class="carousel-inner">
 
@@ -131,8 +131,13 @@
                                 <img src="../img/maratona3.jpg" class="img-carrossel" alt="Paisagem em São Paulo">
                                 <img src="../img/maratona4.jpg" class="img-carrossel" alt="Ponto turístico em São Paulo">
                                 <img src="../img/maratona5.png" class="img-carrossel" alt="Vista da cidade">
+                                <img src="../img/maratona6.jpg" class="img-carrossel" alt="Corredores em uma maratona">
+                                <img src="../img/maratona7.jpg" class="img-carrossel" alt="Corredores correndo em uma avenida">
+                                <img src="../img/maratona8.jpg" class="img-carrossel" alt="Ponte estaiada em São Paulo">
+                                <img src="../img/maratona9.jpg" class="img-carrossel" alt="Ponte estaiada em fim de tarde">
+                                <img src="../img/maratona10.jpg" class="img-carrossel" alt="Ponte estaiada a noite">
                             </div>       
-                        </div>                        
+                        </div>      
                     </div>
 
                     <button class="carousel-control-prev seta-carrossel"
@@ -152,20 +157,8 @@
                             <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                             <span class="visually-hidden">Próximo</span>
                     </button>
-                </div>
 
-                <div class="carousel-indicators indicadores-hot">
-                    <button type="button" 
-                            data-bs-target="#carousel-hot"
-                            data-bs-slide-to="0"
-                            class="active"
-                            aria-current="true"
-                            aria-label="Slide 1"></button>
-                    
-                    <button type="button"
-                            data-bs-target="#carousel-hot"
-                            data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
+                    <div class="carousel-indicators indicadores-hot"></div>
                 </div>
             </div>
         </section>
@@ -259,7 +252,7 @@
 
                     <div class="col-6 col-lg-3 beneficio-item">
                         <i class="fa-solid fa-heart-pulse"></i>
-                        <h3>Incentivo a<br> vida saudável</h3>
+                        <h3>Incentivo à<br> vida saudável</h3>
                     </div>
 
                     <div class="col-6 col-lg-3 beneficio-item">
@@ -269,7 +262,7 @@
 
                     <div class="col-6 col-lg-3 beneficio-item">
                         <i class="fa-solid fa-star"></i>
-                        <h5>Uma medalha<small> para celebrar sua conquista</small></h5>
+                        <h3>Uma medalha<br> para celebrar sua conquista</h3>
                     </div>
                 </div>
             </div>
@@ -277,43 +270,21 @@
     </main>
 
 
-    <footer class="footer-hot">
-        <div class="container-fluid px-3 px-lg-5 pt-4 pb-3">
-            <div class="row align-items-center g-3">
-                <div class="col-lg-3 d-flex justify-content-center justify-content-lg-start">
-                    <a href="index.html" class="logo" aria-label="Hot Runners - Inicio">
-                        <i class="fa-solid fa-person-running"></i>
-                        <span class="logo-texto">
-                            <span class="logo-hot">HOT</span>
-                            <span class="logo-runners">RUNNERS</span>
-                        </span>
-                    </a>
-                </div>
-
-                <div class="col-lg-6">
-                    <nav class="footer-links">
-                        <a href="index.html">Início</a> |
-                        <a href="inscricoes.html">Inscrições</a> |
-                        <a href="cidade.html">A Cidade</a> |
-                        <a href="maratonas.html">Maratonas</a> |
-                        <a href="termo.html">Termo</a> |
-                        <a href="faq.html">FAQ</a>
-                    </nav>   
-                </div>
-
-                <div class="col-lg-3 redes text-center text-lg-end">
+    <footer class="footer-hot footer-simples">
+        <div class="container-fluid px-3 px-lg-5 py-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                <div class="redes">
                     <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
                     <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                     <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
                 </div>
+                <span class="divisor d-none d-md-block"></span>
+
+                <p class="copyright">
+                    © 2026 Hot Runners. Todos os direitos reservados.
+                    | São Paulo - SP
+                </p>
             </div>
-
-            <hr>
-
-            <p class="copyright">
-                © 2026 Hot Runners. Todos os direitos reservados.
-                | São Paulo - SP
-            </p>
         </div>
     </footer>
 

@@ -115,7 +115,7 @@
 .seta-carrossel {
     width: 44px;
     height: 44px;
-    top: 50%;
+    top: calc(50% - 13px);
     transform: translateY(-50%);
     background-color: var(--azul);
     border: 2px solid white;
@@ -288,10 +288,6 @@
 @media (max-width: 767px) {
     .galeria {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .galeria img:nth-child(n + 3) {
-        display: none;
     }
 }
 
