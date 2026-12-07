@@ -3,9 +3,205 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+
+    <title>FAQ | Hot Runners</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-hot">
+            <div class="container-fluid px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand logo" aria-label="Hot Runners - Inicio">
+                    <i class="fa-solid fa-person-running"></i>
+                    <span class="logo-texto">
+                        <span class="logo-hot">HOT</span>
+                        <span class="logo-runners">RUNNERS</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menu">
+                    
+                        <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-1">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="inscricoes.html" class="nav-link" aria-current="page">Inscrições</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cidade.html" class="nav-link">A Cidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="maratonas.html" class="nav-link">Maratonas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="termo.html" class="nav-link">Termo de Responsabilidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="faq.html" class="nav-link active">FAQ</a>
+                        </li>
+                    </ul>
+
+                    <a href="inscricoes.html" class="btn btn-inscricao mt-3 mt-lg-0">
+                        <i class="fa-solid fa-person-running me-1"></i> Inscreva-se
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-pagina hero-compacto hero-faq">
+            <div class="container">
+                <h1>FAQ</h1>
+                <p>Tire suas dúvidas sobre<br> a Hot Runners.</p>
+            </div>
+        </section>
+
+        <section class="faq py-5">
+            <div class="container">
+                <div class="accordion accordion-faq" id="faq">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta1"
+                                    aria-expanded="false" aria-controls="resposta1">
+                                Qual é a data da maratona?    
+                            </button>
+                        </h2>
+
+                        <div id="resposta1" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>A Hot Runners acontece no dia <strong>26 de dezembro de 2026</strong>, em São Paulo - SP.
+                                A largada está prevista para as 7h.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta2"
+                                    aria-expanded="false" aria-controls="resposta2">
+                                Como faço para me inscrever?
+                            </button>
+                        </h2>
+
+                        <div id="resposta2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>É só acessar a página <a href="inscricoes.html">Inscrições</a>, preencher seus dados e  clicar
+                                em "Enviar Inscrição". Lembrando que só são aceitas inscrições de atletas com IMC entre 17 e 35.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta3"
+                                    aria-expanded="false" aria-controls="resposta3">
+                                Qual o valor da inscrição?
+                            </button>
+                        </h2>
+
+                        <div id="resposta3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>A inscrição custa <strong>R$ 120,00</strong> para todas as modalidades (42K, 21K, 10K e 5K Caminhada).
+                                Atletas com 60 anos ou mais pagam meia.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta4"
+                                    aria-expanded="false" aria-controls="resposta4">
+                                Posso mudar minha inscrição?
+                            </button>
+                        </h2>
+
+                        <div id="resposta4" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>Sim. Você pode trocar de modalidade ou corrigir seus dados até 15 dias antes da prova, entrando em contato
+                                pelo e-mail <strong>contato@hotrunners.com.br</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta5"
+                                    aria-expanded="false" aria-controls="resposta5">
+                                Haverá medalha para todos os participantes?
+                            </button>
+                        </h2>
+
+                        <div id="resposta5" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>Sim! Todos os atletas que completarem o percurso recebem a medalha oficial da Hot Runners na linha de chegada.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#resposta6"
+                                    aria-expanded="false" aria-controls="resposta6">
+                                Onde retiro meu kit?
+                            </button>
+                        </h2>
+
+                        <div id="resposta6" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body">
+                                <p>O kit (camiseta, número de peito e chip) é retirado nos dois dias anteriores à prova, no local informado por e-mail
+                                após a inscrição. Leve um documento com foto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-hot footer-simples">
+        <div class="container-fluid px-3 px-lg-5 py-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                <div class="redes">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <span class="divisor d-none d-md-block"></span>
+
+                <p class="copyright">
+                    © 2026 Hot Runners. Todos os direitos reservados.
+                    | São Paulo - SP
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
