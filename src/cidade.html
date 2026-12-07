@@ -84,51 +84,99 @@
                 </div>
 
                 <div class="row g-4">
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/paulista.jpg" alt="Avenida Paulista com seus prédios">
                             <h3>Avenida Paulista</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
 
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/masp.jpg" alt="Museu de Arte de São Paulo (MASP)">
                             <h3>MASP</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
 
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/ibirapuera.jpg" alt="Lago do Parque Ibirapuera">
                             <h3>Parque Ibirapuera</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
 
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/centro-historico.jpg" alt="Prédios do Centro Histórico em São Paulo">
                             <h3>Centro Histórico</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
 
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/ponte-estaiada.jpg" alt="Ponte Estaiada Octavio Frias de Oliveira">
                             <h3>Ponte Estaiada</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
 
-                    <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
                         <div class="card-ponto">
                             <img src="../img/mercadao.jpg" alt="Fachada do Mercado Municipal de São Paulo">
                             <h3>Mercadão Municipal</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card-ponto">
+                            <img src="../img/theatro-municipal.jpg" alt="Theatro Municipal de São Paulo">
+                            <h3>Theatro Municipal</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="card-ponto">
+                            <img src="../img/liberdade.jpg" alt="Bairro da Liberdade em São Paulo">
+                            <h3>Liberdade</h3>
+                            <span class="card-ponto-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
+
+    <div class="modal fade" id="modal-galeria" tabindex="-1" aria-labelledby="galeria-titulo" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content modal-galeria">
+                <button type="button" class="btn-close btn-close-white galeria-fechar"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+            
+                <div class="galeria-palco">
+                    <button type="button" class="galeria-seta galeria-anterior" aria-label="Foto anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <img id="galeria-imagem" src="" alt="">
+                
+                    <button type="button" class="galeria-seta galeria-proxima" aria-label="Próxima foto">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+
+                <div class="galeria-legenda">
+                    <h3 id="galeria-titulo"></h3>
+                    <span id="galeria-contador"></span>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <footer class="footer-hot footer-simples">
         <div class="container-fluid px-3 px-lg-5 py-4">
@@ -150,5 +198,6 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/cidade.js"></script>
 </body>
 </html>
