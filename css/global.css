@@ -230,6 +230,22 @@ body {
     margin: 0;
 }
 
+.modal-hot {
+    border: none;
+    border-radius: 20px;
+    color: var(--azul);
+}
+
+.modal-icone {
+    font-size: 4rem;
+    color: #1e8e3e;
+    margin-bottom: 12px;
+}
+
+.modal-hot h3 {
+    font-weight: 800;
+}
+
 .footer-hot {
     position: relative;
     overflow: hidden;
