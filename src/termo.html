@@ -3,9 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Termo de Responsabilidade</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+
+    <title>Termo de Responsabilidade | Hot Runners</title>
 </head>
 <body>
-    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-hot">
+            <div class="container-fluid px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand logo" aria-label="Hot Runners - Inicio">
+                    <i class="fa-solid fa-person-running"></i>
+                    <span class="logo-texto">
+                        <span class="logo-hot">HOT</span>
+                        <span class="logo-runners">RUNNERS</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu"
+                        aria-controls="menu"
+                        aria-expanded="false"
+                        aria-label="Abrir menu">
+                    
+                        <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto align-items-center gap-lg-1">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="inscricoes.html" class="nav-link active" aria-current="page">Inscrições</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="cidade.html" class="nav-link">A Cidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="maratonas.html" class="nav-link">Maratonas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="termo.html" class="nav-link">Termo de Responsabilidade</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="faq.html" class="nav-link">FAQ</a>
+                        </li>
+                    </ul>
+
+                    <a href="inscricoes.html" class="btn btn-inscricao mt-3 mt-lg-0">
+                        <i class="fa-solid fa-person-running me-1"></i> Inscreva-se
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-pagina hero-compacto hero-termo">
+            <div class="container">
+                <h1>TERMO DE<br> <span class="destaque">RESPONSABILIDADE</span></h1>
+                <p>Leia, aceite e confirme sua participação.</p>
+            </div>
+        </section>
+
+        <section class="termo py-5">
+            <div class="container">
+                <div class="card-termo">
+                    <div class="cabecalho-termo">
+                        <i class="fa-solid fa-file-signature"></i>
+                        <h2>Termo de Responsabilidade</h2>
+                    </div>
+
+                    <div class="pdf-termo">
+                        <object data="../docs/termo.pdf#view=FitH" type="application/pdf"
+                                aria-label="Termo de Responsabilidade em PDF">
+                            
+                            <div class="pdf-fallback">
+                                <i class="fa-regular fa-file-pdf"></i>
+                                <p>Seu navegador não conseguiu exibir o PDF aqui.</p>
+                                <a href="../docs/termo.pdf" target="_blank" rel="noopener" class="btn btn-saiba">
+                                    Abrir o termo em PDF
+                                </a>
+                            </div>    
+                        </object>
+                    </div>
+
+                    <a href="../docs/termo.pdf" target="_blank" rel="noopener" class="link-pdf">
+                        <i class="fa-solid fa-up-right-from-square me-1"></i> Abrir o PDF em outra aba
+                    </a>
+
+                    <form id="form-termo" class="form-termo" novalidate>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="aceite" name="aceite" required>
+                            <label class="form-check-label" for="aceite">
+                                Li e aceito o termo de responsabilidade
+                            </label>
+
+                            <div class="invalid-feedback">
+                                <p>Você precisa aceitar o termo para confirmar sua participação</p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-inscricao btn-confirmar">
+                            <i class="fa-solid fa-check me-2"></i> Confirmar Participação
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-hot footer-simples">
+        <div class="container-fluid px-3 px-lg-5 py-4">
+            <div class="d-flex flex-column flex-md-row align-items-center gap-3">
+                <div class="redes">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <span class="divisor d-none d-md-block"></span>
+                <p class="copyright">
+                    © 2026 Hot Runners. Todos os direitos reservados. | São Paulo - SP
+                </p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
