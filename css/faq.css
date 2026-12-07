@@ -1,0 +1,81 @@
+.hero-faq {
+    background-image: linear-gradient(90deg, rgba(6, 26, 51, 0.95) 0%, rgba(6, 26, 51, 0.7) 35%, rgba(6, 26, 51, 0) 70%),
+                      url("../img/faq.png");
+}
+
+.hero-faq p::after {
+    content: "";
+    display: block;
+    width: 130px;
+    height: 4px;
+    margin-top: 14px;
+    border-radius: 4px;
+    background-color: var(--laranja);
+}
+
+.accordion-faq .accordion-item {
+    border: 1px solid #e3e8f0;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 14px rgba(9, 39, 72, 0.06);
+}
+
+.accordion-faq .accordion-button {
+    padding: 18px 28px;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 700;
+    color: var(--azul);
+    background-color: white;
+    box-shadow: none;
+}
+
+.accordion-faq .accordion-button:not(.collapsed) {
+    color: var(--laranja);
+    background-color: white;
+    box-shadow: none;
+}
+
+.accordion-faq .accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(244, 119, 0, 0.2);
+}
+
+.accordion-faq .accordion-button::after {
+    content: "\2b";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 1.4rem;
+    background-image: none;
+    width: auto;
+    height: auto;
+    color: var(--azul);
+    transition: transform 0.3s ease;
+}
+
+.accordion-faq .accordion-button:not(.collapsed)::after {
+    background-image: none;
+    color: var(--laranja);
+    transform: rotate(45deg);
+}
+
+.accordion-faq .accordion-body {
+    padding: 0.28px 22px;
+    font-size: 1.1rem;
+    color: #3c4f66;
+}
+
+.accordion-faq .accordion-body a {
+    color: var(--laranja);
+    font-weight: 700;
+}
+
+@media (max-width: 575px) {
+    .accordion-faq .accordion-button {
+        padding: 16px 18px;
+    }
+
+    .accordion-faq .accordion-body {
+        padding: 0 18px 18px;
+    }
+}
